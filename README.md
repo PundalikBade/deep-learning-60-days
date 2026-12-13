@@ -6,6 +6,10 @@ A hands-on journey from neural-network fundamentals to CNNs,
 sequence models, attention and Transformers using Python,
 NumPy and PyTorch.
 
+## Lecture notes
+
+[Lecture 1 · Micrograd and backpropagation](foundations/01-micrograd/) · [Practice questions and solutions](foundations/01-micrograd/questions.md)
+
 ## Objectives
 
 - Understand neural networks and backpropagation.
