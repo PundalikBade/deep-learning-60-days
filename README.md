@@ -10,6 +10,8 @@ NumPy and PyTorch.
 
 [Lecture 1 · Micrograd and backpropagation](foundations/01-micrograd/) · [Practice questions and solutions](foundations/01-micrograd/questions.md)
 
+[Lecture 2 · Makemore and bigram language models](foundations/02-makemore/) · [Practice questions and solutions](foundations/02-makemore/questions.md)
+
 ## Objectives
 
 - Understand neural networks and backpropagation.
